@@ -15,7 +15,7 @@ Ensure the following are installed on your system:
 - **Operating System:** Windows / macOS / Linux  
 - **Version Control:** [Git](https://git-scm.com/downloads)  
 - **GitHub Desktop:** [Download here](https://desktop.github.com/)  
-- **Programming Language:** Python 3.8+ (or your project’s specific runtime)  
+- **Programming Language:** TypeScript
 - **Dependencies:** As listed in `requirements.txt` or setup script
 
 ---
